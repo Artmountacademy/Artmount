@@ -581,6 +581,7 @@ body:has(#menu-toggle:checked) {
   .hero-title {
     font-size: 48px;
     margin-top:0px;
+    width:85%;
   }
   .hero{
     padding:0px;

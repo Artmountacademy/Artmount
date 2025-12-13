@@ -204,8 +204,7 @@
                   </div>
 
                   <!-- Submit button moved INSIDE -->
-                  <button type="submit" class="section-btn-outline-info1 reveal popup"
-                    id="submitBtn">Submit</button>
+                  <button type="submit" class="section-btn-outline-info1 reveal popup" id="submitBtn">Submit</button>
 
                 </form>
               </div>
@@ -720,61 +719,79 @@
 
   </section>
   <!--==================== logo ============================-->
-  <div class="logo">
-    <h2 class="logo-text reveal-down">Our Technolgy Partners for <span class="colored-text">Placements</span></h2>
-      <div class="carousel-container">
-        <div class="carousel-track">
-          <!-- ORIGINAL 10 -->
-          <div class="carousel-slide"><div class="logo-box"><img src="wraptron logo.png" alt="Wraptron logo"></div></div>
-          <div class="carousel-slide"><div class="logo-box"><img src="codeup logo.png" alt="Codeup logo"></div></div>
-          <div class="carousel-slide"> <div class="logo-box"><img src="ddc logo.jpg" alt="DDC logo"></div></div>
-          <div class="carousel-slide"><div class="logo-box"><img src="Collobrator-03.png" alt="Partner logo"></div></div>
-          <div class="carousel-slide"><div class="logo-box"><img src="Collobrator-04.png" alt="Partner logo"></div></div>
-          <div class="carousel-slide"><div class="logo-box"><img src="BBt-3.png" alt="Partner logo"></div></div>
-          <div class="carousel-slide"><div class="logo-box"><img src="Collobrator-06.png" alt="Partner logo"></div></div>
-          <div class="carousel-slide"><div class="logo-box"><img src="Fronseye-Logo-BNI.jpg" alt="Fronseye logo"></div></div>
-          <div class="carousel-slide"><div class="logo-box"><img src="Logo.webp" alt="Partner logo"></div></div>
-          <div class="carousel-slide"><div class="logo-box"><img src="seaport-ai-logo.png" alt="Seaport AI logo"></div></div>
+    <div class="logo">
+        <h2 class="logo-text reveal-down">Our Technolgy Partners for <span class="colored-text">Placements</span></h2>
+        <div class="carousel-container">
+            <div class="carousel-track">
+                <div class="group">
+                    <!-- ORIGINAL 10 -->
+                    <div class="logo-box"><img src="wraptron logo.png" alt="Wraptron logo"></div>
+                    <div class="logo-box"><img src="codeup logo.png" alt="Codeup logo"></div>
+                    <div class="logo-box"><img src="ddc logo.jpg" alt="DDC logo"></div>
+                    <div class="logo-box"><img src="Collobrator-03.png" alt="Partner logo"></div>
+                    <div class="logo-box"><img src="Collobrator-04.png" alt="Partner logo"></div>
+                    <div class="logo-box"><img src="BBt-3.png" alt="Partner logo"></div>
 
-          <!-- DUPLICATED 10 -->
-          <div class="carousel-slide"><div class="logo-box"><img src="wraptron logo.png" alt="Wraptron logo"></div></div>
-          <div class="carousel-slide"><div class="logo-box"><img src="codeup logo.png" alt="Codeup logo"></div></div>
-          <div class="carousel-slide"><div class="logo-box"><img src="ddc logo.jpg" alt="DDC logo"></div></div>
-          <div class="carousel-slide"><div class="logo-box"><img src="Collobrator-03.png" alt="Partner logo"></div></div>
-          <div class="carousel-slide"><div class="logo-box"><img src="Collobrator-04.png" alt="Partner logo"></div></div>
-          <div class="carousel-slide"><div class="logo-box"><img src="BBt-3.png" alt="Partner logo"></div></div>
-          <div class="carousel-slide"><div class="logo-box"><img src="Collobrator-06.png" alt="Partner logo"></div></div>
-          <div class="carousel-slide"><div class="logo-box"><img src="Fronseye-Logo-BNI.jpg" alt="Fronseye logo"></div></div>
-          <div class="carousel-slide"><div class="logo-box"><img src="Logo.webp" alt="Partner logo"></div></div>
-          <div class="carousel-slide"><div class="logo-box"><img src="seaport-ai-logo.png" alt="Seaport AI logo"></div></div>
+                    <div class="logo-box"><img src="Collobrator-06.png" alt="Partner logo"></div>
+
+                    <div class="logo-box"><img src="Fronseye-Logo-BNI.jpg" alt="Fronseye logo"></div>
+
+                    <div class="logo-box"><img src="Logo.webp" alt="Partner logo"></div>
+
+                    <div class="logo-box"><img src="seaport-ai-logo.png" alt="Seaport AI logo"></div>
+                </div>
+
+                <!-- DUPLICATED 10 -->
+                <div aria-hidden="" class="group">
+                    <div class="logo-box"><img src="wraptron logo.png" alt="Wraptron logo"></div>
+
+                    <div class="logo-box"><img src="codeup logo.png" alt="Codeup logo"></div>
+
+                    <div class="logo-box"><img src="ddc logo.jpg" alt="DDC logo"></div>
+
+                    <div class="logo-box"><img src="Collobrator-03.png" alt="Partner logo"></div>
+
+                    <div class="logo-box"><img src="Collobrator-04.png" alt="Partner logo"></div>
+
+                    <div class="logo-box"><img src="BBt-3.png" alt="Partner logo"></div>
+
+                    <div class="logo-box"><img src="Collobrator-06.png" alt="Partner logo"></div>
+
+                    <div class="logo-box"><img src="Fronseye-Logo-BNI.jpg" alt="Fronseye logo"></div>
+
+                    <div class="logo-box"><img src="Logo.webp" alt="Partner logo"></div>
+
+                    <div class="logo-box"><img src="seaport-ai-logo.png" alt="Seaport AI logo"></div>
+
+                </div>
+            </div>
         </div>
 
-      </div>
-    
-    <script>
-      (function () {
-        const reveals = document.querySelectorAll('.reveal-down');
 
-        if (!('IntersectionObserver' in window)) {
-          reveals.forEach(el => el.classList.add('active'));
-          return;
-        }
+        <script>
+            (function () {
+                const reveals = document.querySelectorAll('.reveal-down');
 
-        const obs = new IntersectionObserver((entries) => {
-          entries.forEach(entry => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('active');
-            }
-          });
-        }, { threshold: 0.2 });
+                if (!('IntersectionObserver' in window)) {
+                    reveals.forEach(el => el.classList.add('active'));
+                    return;
+                }
 
-        reveals.forEach(el => obs.observe(el));
-      })();
+                const obs = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('active');
+                        }
+                    });
+                }, { threshold: 0.2 });
 
-    </script>
+                reveals.forEach(el => obs.observe(el));
+            })();
+
+        </script>
 
 
-  </div>
+    </div>
   <!-- ================= TESTIMONIALS SECTION ================= -->
   <section class="testimonials-section">
     <div class="container">
@@ -1032,28 +1049,23 @@
   <!-- ================= Footer ================= -->
   <footer class="custom-footer">
     <div class="container-fluid">
-      <div class="row footer-main-row">
-        <!-- COLUMN 1: Logo + Intro + Social -->
-        <div class="col-lg-4 col-md-6 footer-col">
-          <div class="footer-left shifted-col">
-            <!-- Logo -->
-            <img src="artmount-logo-a.png" alt="ArtMount Academy" class="footer-logo">
+      <div class="row footer-main-row justify-content-between">
 
-            <!-- Intro text (replace line later, structure same) -->
+        <!-- COLUMN 1: Logo + Intro -->
+        <div class="col-lg-3 col-md-6 footer-col">
+          <div class="footer-left ">
+            <img src="artmount-logo-a.png" alt="ArtMount Academy" class="footer-logo">
             <p class="footer-text">
               From innovative marketing strategies to operational excellence, we provide expert
             </p>
-
-            <!-- Social Icons -->
-
           </div>
         </div>
 
-        <!-- COLUMN 2: Center Navigation -->
-        <div class="col-lg-4 col-md-6 footer-col">
-          <div class="shifted-col">
-            <h5 class="footer-menu-title">Menu</h5>
-            <nav class="footer-menu">
+        <!-- COLUMN 2: Quick Links -->
+        <div class="col-lg-3 col-md-6 footer-col">
+          <div class="shifted-col ">
+            <h5 class="footer-menu-title text-center">Quick Links</h5>
+            <nav class="footer-menu ">
               <a href="Home.html" class="footer-link hover-pop underline-anim">Home</a>
               <a href="Our_Courses.html" class="footer-link hover-pop underline-anim">Our Courses</a>
               <a href="About_Us.html" class="footer-link hover-pop underline-anim">About Us</a>
@@ -1064,44 +1076,54 @@
         </div>
 
         <!-- COLUMN 3: Address -->
-        <div class="col-lg-4 col-md-12 footer-col">
+        <div class="col-lg-3 col-md-6 footer-col">
+          <div class="footer-contact shifted-col">
+            <h5>Contact</h5>
+            <p><strong>Phone:</strong> <br>+91 8778359643</p>
+            <p><strong>Email:</strong> <br>info@artmountacademy.com</p>
+          </div>
+        </div>
+
+        
+
+        <!-- COLUMN 4: Contact Information -->
+        <div class="col-lg-3 col-md-6 footer-col">
           <div class="footer-address shifted-col">
             <h5>Office Address</h5>
-            <p>N0.4,Alamathi main road,New vellanur,</p>
-            <p>Avadi, Chennai-600062</p>
-
+            <p>No.4, Alamathi main road, New Vellanur, Avadi, Chennai-600062</p>
 
             <div style="margin-top: 20px;">
-              <p>c201a, 19th St, periar nagaar West,</p>
-              <p> Perambur, Chennai-600082</p>
-
+              <p>c201a, 19th St, Periar Nagar West, Perambur, Chennai-600082</p>
             </div>
           </div>
         </div>
+
       </div>
+
       <div class="footer-social">
-              <ul class="socials">
-                <li><a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c9/Linkedin.svg"
-                      alt="LinkedIn"></a></li>
+        <ul class="socials">
+          <li><a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c9/Linkedin.svg"
+                alt="LinkedIn"></a></li>
 
-                <li><a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"
-                      alt="Instagram"></a></li>
+          <li><a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"
+                alt="Instagram"></a></li>
 
-                <li><a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
-                      alt="WhatsApp"></a></li>
+          <li><a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+                alt="WhatsApp"></a></li>
 
-                <li><a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/2023_Facebook_icon.svg"
-                      alt="Facebook"></a></li>
+          <li><a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/2023_Facebook_icon.svg"
+                alt="Facebook"></a></li>
 
-                <li><a href="mailto:info@artmountacademy.com"><img
-                      src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg"
-                      alt="gmail"></a></li>
-              </ul>
-            </div>
+          <li><a href="mailto:info@artmountacademy.com"><img
+                src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="gmail"></a>
+          </li>
+        </ul>
+      </div>
 
       <!-- BOTTOM BRANDING -->
       <div class="footer-bottom">
-        <span>ArtMount Academy</span>
+        
+        <p>ARTMOUNT</p>
       </div>
     </div>
   </footer>

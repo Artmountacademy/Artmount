@@ -332,8 +332,10 @@ body:has(#menu-toggle:checked) {
 }
 .contact-value1{
   width:250px;
+  font-weight: 600;
   font-size: 24px;
 }
+
 .contact-hours2{
   color: #000000 !important;
     font-size: 24px !important;     /*font-size: 20px*/
@@ -342,7 +344,7 @@ body:has(#menu-toggle:checked) {
     height:70px;
     font-weight:400;
     margin-top: 0px !important;
-    width:160px;
+    width:170px;
 }
 .contact-hours1{
   color: #000000ff !important;
@@ -351,14 +353,15 @@ body:has(#menu-toggle:checked) {
     height:70px;
     font-weight:400;
     margin-top: 0px !important;
-    width:160px;
+    width:170px;
 }
 
 .contact-hours {
     color: #000000ff !important;
     font-size: 24px !important;
     line-height: 1.4 !important;
-    margin-top: 0px !important;
+    font-weight:500;
+    margin-bottom: 10px !important;
 }
 
 /* Override Bootstrap default styles */
@@ -384,6 +387,10 @@ h1, h2, h3, h4, h5, h6 {
       width:100%;
       font-size:20px;
     }
+    .hero-title{
+      margin:0px auto;
+      width:80%;
+    }
 
     .contact-title {
         margin-left: 20px;
@@ -393,7 +400,7 @@ h1, h2, h3, h4, h5, h6 {
     }
 
     .contact-subtitle {
-        font-size: 45px;
+        font-size: 32px;
         height: 80px;
         margin-left: 20px;
         margin-top: 10px !important;
@@ -426,7 +433,7 @@ h1, h2, h3, h4, h5, h6 {
     }
     .contact-hours2 {
        
-        width:160px;
+        width:170px;
     }
 }
 
@@ -475,11 +482,6 @@ h1, h2, h3, h4, h5, h6 {
         text-align: center;
     }
 
-    .contact-title {
-        margin: 20px auto 15px auto !important;
-        font-size: 22px;           /*font-size: 22px;*/
-        margin-left: 0 !important;
-    }
 
     .contact-subtitle {
         font-size: 28px;
@@ -488,13 +490,19 @@ h1, h2, h3, h4, h5, h6 {
         margin-left: 0 !important;
     }
 
-    .contact-details {
-        margin: 0 auto 20px auto !important;
+    .contact-details1 {
+        margin: 0px 20px!important;
         margin-left: 0 !important;
+    }
+    .contact-details2 {
+        margin: 0px 0px 20px 40px !important;
     }
 
     .contact-label{
       font-size:17px;                 /* Newly added css part*/
+    }
+    .contact-divider{
+      margin-left:20px !important;
     }
     
     .contact-value {
@@ -511,6 +519,7 @@ h1, h2, h3, h4, h5, h6 {
 
      .contact-hours {            /* Newly added css part*/
         font-size: 16px !important;
+        width:170px;
         
     }
 
@@ -563,10 +572,9 @@ h1, h2, h3, h4, h5, h6 {
     }
 
   
-    .hero-title
-    {
+    .hero-title{
       font-size:36px;
-      widht:80% !important;
+      widht:200px !important;
     }
 
     .contact-subtitle {
